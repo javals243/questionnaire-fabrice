@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Questionnaire Hypnose – 36 questions préparatoires</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d1021; --card:#141833; --muted:#b8c0ff; --text:#e9ecff;
+    --accent:#ffd166; --ok:#38d996; --err:#ff6b6b;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:
+    radial-gradient(1200px 800px at 20% -10%, #1a2052, transparent),
+    radial-gradient(1000px 700px at 120% 20%, #142042, transparent), var(--bg);
+    color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;}
+  a{color:var(--accent)}
+  .wrap{max-width:980px;margin:0 auto;padding:28px 20px 64px}
+  header{
+    background:linear-gradient(160deg, rgba(122,211,255,.08), rgba(255,209,102,.08));
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px; padding:24px; display:flex; gap:18px; align-items:center;
+    backdrop-filter: blur(6px);
+  }
+  .logo-stack{display:flex; flex-direction:column; align-items:center; gap:8px}
+  .logo-img{
+    width:76px;height:76px;border-radius:12px;flex:0 0 auto; object-fit:contain; background:#0d1021;
+    box-shadow: 0 8px 30px rgba(0,0,0,.25); padding:6px; border:1px solid rgba(255,255,255,.12);
+  }
+  /* Sous le logo : Verdana en deux lignes centrées */
+  .brand{text-align:center; font-family: Verdana, Geneva, Tahoma, sans-serif; color:#fff; font-weight:bold; line-height:1.1}
+  .brand .tahiti{display:block; text-align:center;}
+  .brand .hypnose{display:block; text-align:center;}
+
+  /* Titre principal : Verdana */
+  header h1{font-family: Verdana, Geneva, Tahoma, sans-serif; font-size:28px; margin:0 0 6px; letter-spacing:.2px; color:#fff}
+  header p{margin:0;color:var(--muted);line-height:1.6}
+  .pill{display:inline-block; padding:6px 10px; border:1px solid rgba(255,255,255,.14);
+    border-radius:999px; font-size:12px; color:var(--muted); margin-top:10px}
+
+  .card{
+    background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+    border:1px solid rgba(255,255,255,.09);
+    border-radius:14px; padding:22px; margin-top:18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.18);
+  }
+  .card h2{margin:0 0 10px; font-size:20px; color:#f2f4ff; letter-spacing:.2px}
+  .muted{color:var(--muted); font-size:14px; line-height:1.6}
+
+  form{margin-top:14px}
+  .q{margin:14px 0; padding:12px; border:1px solid rgba(255,255,255,.08);
+     border-radius:12px; background-color:rgba(13,16,33,.35)}
+  label{display:block; font-weight:600; margin:0 0 8px; color:#e8ebff}
+  textarea, input[type="text"], input[type="email"]{
+    width:100%; padding:12px 14px; border-radius:10px;
+    border:1px solid rgba(255,255,255,.08);
+    background:#0e1330; color:var(--text); font-size:14px; outline:none; resize:vertical; min-height:84px;
+  }
+  input[type="checkbox"]{ transform:translateY(2px); margin-right:6px; }
+  .row{display:flex; gap:10px; flex-wrap:wrap}
+  .row > *{flex:1 1 220px}
+  .note{font-size:13px; color:var(--muted)}
+  .progress{height:8px; background:rgba(255,255,255,.08); border-radius:999px; overflow:hidden; margin-top:10px}
+  .bar{height:100%; width:0%; background:linear-gradient(90deg, #7ad3ff, #ffd166)}
+  .status{margin-top:10px; font-size:13px}
+  .ok{color:var(--ok)} .err{color:var(--err)}
+  .cta{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:14px}
+  .btn{appearance:none; border:none; cursor:pointer; font-weight:700; letter-spacing:.3px;
+    padding:12px 16px; border-radius:12px; color:#0d1021; background:linear-gradient(135deg, var(--accent), #ffb703);
+    box-shadow: 0 10px 22px rgba(255,209,102,.25)}
+  .btn.secondary{background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.14)}
+  footer{opacity:.8; margin-top:22px; font-size:12px; text-align:center; color:#b8c0ff}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="card">
+      <div class="logo-stack">
+        <img class="logo-img" src="https://www.tahiti-hypnose.com/wp-content/uploads/2025/08/Logo-Tahiti-Hypnose.png" alt="Logo Tahiti Hypnose">
+        <div class="brand">
+          <span class="tahiti">Tahiti</span>
+          <span class="hypnose">Hypnose</span>
+        </div>
+      </div>
+      <div>
+        <h1>Questionnaire Hypnose – 36 questions préparatoires</h1>
+        <p class="muted">
+          Pour t’accompagner au mieux, je t’envoie ce petit questionnaire préparatoire. Il pourra t’aider à poser tes intentions, à identifier ce que tu aimerais transformer, et de mon côté, à adapter notre séance à tes besoins profonds.
+          <br><span class="pill">Optionnel — aucune pression ✨</span>
+        </p>
+      </div>
+    </header>
+
+    <form id="form" class="card" autocomplete="on" method="POST" action="send.php">
+      <h2>Avant de commencer</h2>
+      <div class="muted">
+        <p>Cela dit, surtout, ne te mets aucune pression. Si tu n’as pas le temps ou simplement pas l’envie de le remplir, ce n’est absolument pas un problème. Nous pourrons aborder tous ces sujets tranquillement ensemble le jour de notre rendez-vous.</p>
+        <p>L’essentiel, c’est que tu te sentes en confiance et à l’aise 😊</p>
+        <p>Notre cerveau est une fabuleuse machine à trouver des solutions. Il suffit parfois de lui poser les bonnes questions pour qu’il se mette en route. Ce questionnaire est justement conçu pour cela : stimuler ton imagination – cette capacité qui est encore plus puissante en état d’hypnose – afin que ton inconscient commence déjà à cheminer vers des réponses utiles.</p>
+        <p>Tu peux simplement lire les questions, y réfléchir quelques instants ou y répondre par écrit si tu le souhaites. C’est un exercice optionnel, mais il peut vraiment renforcer ta motivation et t’aider à clarifier ton objectif.</p>
+        <p class="note"><em>Si tu préfères, tu peux aussi répondre par Word et me l’envoyer à : <strong>fabrice@tahiti-hypnose.com</strong></em></p>
+      </div>
+
+      <div class="row">
+        <div>
+          <label for="clientName">Ton prénom (facultatif)</label>
+          <input type="text" id="clientName" name="clientName" placeholder="Ex. Moana">
+        </div>
+        <div>
+          <label for="clientEmail">Ton e‑mail (si tu veux recevoir une copie)</label>
+          <input type="email" id="clientEmail" name="clientEmail" placeholder="exemple@email.com">
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <label for="rdvDate">Date du rendez‑vous (facultatif)</label>
+          <input type="text" id="rdvDate" name="rdvDate" placeholder="Ex. 20/09/2025 à 15h">
+        </div>
+        <div>
+          <label for="consent" class="note"><input type="checkbox" id="consent" name="consent" value="1" required> J’accepte que mes réponses soient transmises au praticien pour la préparation de ma séance.</label>
+        </div>
+      </div>
+
+      <div class="progress" aria-hidden="true"><div id="bar" class="bar"></div></div>
+      <div id="progressText" class="note">0 / 36 réponses</div>
+
+      <h2>Préparation à ta séance – 36 questions motivantes</h2>
+      <p class="muted">🧠 Le cerveau aime les solutions. Offrons‑lui les bonnes questions.</p>
+
+      <div class="q"><label for="q1">1 — Quel est l’objectif que tu veux atteindre ? Que veux-tu ?</label><textarea id="q1" name="q1"></textarea></div>
+      <div class="q"><label for="q2">2 — Est-ce que cela dépend de toi ?</label><textarea id="q2" name="q2"></textarea></div>
+      <div class="q"><label for="q3">3 — Qu’est-ce que l’atteinte de ton objectif t’apportera ?</label><textarea id="q3" name="q3"></textarea></div>
+      <div class="q"><label for="q4">4 — Comment sauras-tu que ton objectif est atteint ?</label><textarea id="q4" name="q4"></textarea></div>
+      <div class="q"><label for="q5">5 — Que verras-tu, qu’entendras-tu, que ressentiras-tu à ce moment-là ?</label><textarea id="q5" name="q5"></textarea></div>
+      <div class="q"><label for="q6">6 — Qu’est-ce que cela va t’apporter de plus ?</label><textarea id="q6" name="q6"></textarea></div>
+      <div class="q"><label for="q7">7 — Qu’est-ce qui t’empêche, aujourd’hui, d’atteindre l’objectif ?</label><textarea id="q7" name="q7"></textarea></div>
+      <div class="q"><label for="q8">8 — De quoi as-tu besoin pour atteindre ton objectif ?</label><textarea id="q8" name="q8"></textarea></div>
+      <div class="q"><label for="q9">9 — Est-ce qu’il y a des inconvénients à atteindre l’objectif ?</label><textarea id="q9" name="q9"></textarea></div>
+      <div class="q"><label for="q10">10 — Quel est le pire scénario en cas d’échec dans l’atteinte de l’objectif ?</label><textarea id="q10" name="q10"></textarea></div>
+      <div class="q"><label for="q11">11 — Qui pourrait t’aider à atteindre ton objectif ?</label><textarea id="q11" name="q11"></textarea></div>
+      <div class="q"><label for="q12">12 — Quand tu auras atteint l’objectif, qu’est-ce qui sera différent dans ta vie ?</label><textarea id="q12" name="q12"></textarea></div>
+      <div class="q"><label for="q13">13 — Pourquoi est-ce important pour toi d’atteindre cet objectif ?</label><textarea id="q13" name="q13"></textarea></div>
+      <div class="q"><label for="q14">14 — Que comptes-tu faire en premier pour atteindre ton objectif ?</label><textarea id="q14" name="q14"></textarea></div>
+      <div class="q"><label for="q15">15 — Que se passera-t-il quand tu auras atteint ton objectif ?</label><textarea id="q15" name="q15"></textarea></div>
+      <div class="q"><label for="q16">16 — Quelles seront les conséquences lorsque tu auras atteint ton objectif ?</label><textarea id="q16" name="q16"></textarea></div>
+      <div class="q"><label for="q17">17 — Combien, sur une échelle de 1 à 10, es-tu motivé à surmonter ce problème ?</label><textarea id="q17" name="q17"></textarea></div>
+      <div class="q"><label for="q18">18 — Qu’est-ce qui, selon toi, a déclenché ce problème ?</label><textarea id="q18" name="q18"></textarea></div>
+      <div class="q"><label for="q19">19 — Depuis quand ?</label><textarea id="q19" name="q19"></textarea></div>
+      <div class="q"><label for="q20">20 — Te souviens-tu d’un moment spécifique ou précis lié à ce souci ?</label><textarea id="q20" name="q20"></textarea></div>
+      <div class="q"><label for="q21">21 — Est-ce qu’il y a du stress dans ta vie ?</label><textarea id="q21" name="q21"></textarea></div>
+      <div class="q"><label for="q22">22 — Qu’est-ce qu’en ce moment tu ne fais pas à cause de ce problème ?</label><textarea id="q22" name="q22"></textarea></div>
+      <div class="q"><label for="q23">23 — Qu’est-ce qui devrait se passer en premier pour que tu saches que le problème est résolu ?</label><textarea id="q23" name="q23"></textarea></div>
+      <div class="q"><label for="q24">24 — Combien de fois auras-tu besoin de cette preuve pour te convaincre que ça a marché pour toi ?</label><textarea id="q24" name="q24"></textarea></div>
+      <div class="q"><label for="q25">25 — Décris la seule chose que tu veux apprendre, changer ou renforcer.</label><textarea id="q25" name="q25"></textarea></div>
+      <div class="q"><label for="q26">26 — Si tu avais à te décrire à quelqu’un, que dirais-tu ?</label><textarea id="q26" name="q26"></textarea></div>
+      <div class="q"><label for="q27">27 — Quel a toujours été ton intérêt principal dans la vie ?</label><textarea id="q27" name="q27"></textarea></div>
+      <div class="q"><label for="q28">28 — Qu’est-ce qui est important pour toi ?</label><textarea id="q28" name="q28"></textarea></div>
+      <div class="q"><label for="q29">29 — Qu’est-ce qui te fait le plus plaisir ?</label><textarea id="q29" name="q29"></textarea></div>
+      <div class="q"><label for="q30">30 — Quelles activités ou loisirs as-tu ?</label><textarea id="q30" name="q30"></textarea></div>
+      <div class="q"><label for="q31">31 — As-tu été sous hypnose auparavant ?</label><textarea id="q31" name="q31"></textarea></div>
+      <div class="q"><label for="q32">32 — Quelles sont tes opinions sur l’hypnose ?</label><textarea id="q32" name="q32"></textarea></div>
+      <div class="q"><label for="q33">33 — As-tu des questions, ou des informations supplémentaires que tu aimerais ajouter ?</label><textarea id="q33" name="q33"></textarea></div>
+      <div class="q"><label for="q34">34 — Qu’est-ce qui te fait avancer quand tu as une baisse de moral ?</label><textarea id="q34" name="q34"></textarea></div>
+      <div class="q"><label for="q35">35 — Peux-tu me donner 5 de tes défauts ?</label><textarea id="q35" name="q35"></textarea></div>
+      <div class="q"><label for="q36">36 — Peux-tu me donner 5 de tes qualités ?</label><textarea id="q36" name="q36"></textarea></div>
+
+      <div class="cta">
+        <button type="submit" class="btn">Envoyer au praticien</button>
+        <span id="status" class="status"></span>
+      </div>
+    </form>
+
+    <footer>© Tahiti Hypnose — Ce formulaire est confidentiel. Les réponses sont utilisées uniquement pour préparer la séance.</footer>
+  </div>
+
+  <script>
+    const TOTAL = 36;
+    const ids = Array.from({length: TOTAL}, (_,i)=>`q${i+1}`);
+    const bar = document.getElementById('bar');
+    const progressText = document.getElementById('progressText');
+    function updateProgress(){
+      const filled = ids.reduce((acc,id)=> {
+        const v = (document.getElementById(id).value || '').trim();
+        return acc + (v.length ? 1 : 0);
+      },0);
+      bar.style.width = (filled / TOTAL * 100) + '%';
+      progressText.textContent = filled + " / " + TOTAL + " réponses";
+    }
+    ids.forEach(id => document.getElementById(id).addEventListener('input', updateProgress));
+  </script>
+</body>
+</html>

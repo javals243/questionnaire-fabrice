@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Merci — Tahiti Hypnose</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root{ --bg:#0d1021; --card:#141833; --muted:#b8c0ff; --text:#e9ecff; --accent:#ffd166; }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:
+      radial-gradient(1200px 800px at 20% -10%, #1a2052, transparent),
+      radial-gradient(1000px 700px at 120% 20%, #142042, transparent), var(--bg);
+      color:var(--text); font-family:Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;}
+    .wrap{min-height:100vh; display:flex; align-items:center; justify-content:center; padding:28px}
+    .card{max-width:780px; width:100%; background:linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01));
+      border:1px solid rgba(255,255,255,.09); border-radius:16px; padding:28px; text-align:center;
+      box-shadow: 0 8px 30px rgba(0,0,0,.18);}
+    .logo{width:120px;height:120px; object-fit:contain; border-radius:16px; background:#0d1021; padding:10px; border:1px solid rgba(255,255,255,.12);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25); margin:0 auto 14px; display:block;}
+    .brand{font-family: Verdana, Geneva, Tahoma, sans-serif; font-weight:bold; font-size:30px; line-height:1.1; margin-bottom:10px; }
+    h1{font-family: Verdana, Geneva, Tahoma, sans-serif; margin:10px 0 8px}
+    p.muted{color:var(--muted)}
+    .btn{display:inline-block; margin-top:16px; padding:12px 18px; border-radius:12px; color:#0d1021;
+      background:linear-gradient(135deg, var(--accent), #ffb703); text-decoration:none; font-weight:700}
+    .small{font-size:12px; opacity:.8; margin-top:10px;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <img class="logo" src="https://www.tahiti-hypnose.com/wp-content/uploads/2025/08/Logo-Tahiti-Hypnose.png" alt="Logo Tahiti Hypnose">
+      <div class="brand">Tahiti<br>Hypnose</div>
+      <h1>Merci, votre formulaire a bien été envoyé ✅</h1>
+      <p>Une copie de vos réponses vous a été adressée si vous avez saisi votre e‑mail.</p>
+      <p class="muted">Je reviens vers vous très vite pour préparer sereinement votre séance.</p>
+      <a class="btn" href="index.html">↩︎ Retour au questionnaire</a>
+      <div class="small">© Tahiti Hypnose — Votre confidentialité est respectée.</div>
+    </div>
+  </div>
+</body>
+</html>
